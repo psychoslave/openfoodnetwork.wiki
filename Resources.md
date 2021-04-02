@@ -1,6 +1,7 @@
-# Business 
+# Business domain and network
 
 - https://ofn-user-guide.gitbook.io/ofn-handbook/
+- https://www.foodsystemchange.org/networking/food-system-change-congress/programme
 - https://docs.google.com/presentation/d/1fDR7gpo8tlYW8xpHxdNxb1ywc0Sjd2yg/edit#slide=id.p9
 - https://www.waterfordinc.com/post/2017/06/09/what-presence-means-for-effectiveness
 - https://en.wikipedia.org/wiki/Farm_gate_marketing
@@ -9,17 +10,43 @@
 - https://opensourceseeds.org/sites/default/files/bilder/Enabling%20diversity_Agrecol_21-01-2021.pdf
 - https://osseeds.org/about/
 - http://www.fao.org/3/i0510e/i0510e.pdf
+- https://commown.coop/
+- https://fr.wikipedia.org/wiki/Agriculture
+
+# Business intelligence, statistics and so on
+
+- https://www.metabase.com/
+
+# Contribution
+
+- https://www.openfoodnetwork.org/become-a-contributor/
 
 # Education
 
 - https://www.godan.info/training-courses
 
+# Project and process management
+
+- https://www.loomio.org/g/VwCufgQF/open-food-france
+
+# Social
+
+- https://www.openfoodnetwork.org/find-your-local-open-food-network/
+
 # Technology
 
 - https://github.com/openfoodfoundation/openfoodnetwork/wiki
 - https://github.com/openfoodfoundation/openfoodnetwork/blob/master/docker/README.md
+- https://www.openfoodnetwork.org/software-platform/
+- https://docs.stimulusreflex.com/
+- https://github.com/obie/guide-to-reactive-rails
 
 # Terminology
 
 - https://en.wiktionary.org/wiki/Appendix:Glossary_of_agriculture
 - https://fr.wiktionary.org/wiki/Annexe:Glossaire_de_l’agriculture
+
+# Other
+
+- [OFN’s Software Developer application process](https://drive.google.com/file/d/1V9KDcjUyvBDtuv1_QI_6kx9CeE31yfDS/view)
+- [Convention CIVAM bretagne](https://drive.google.com/file/d/1LuFAN2WjP9QkAumOqwdZlVJy1qBljIwJ/view)
