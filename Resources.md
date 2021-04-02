@@ -28,7 +28,9 @@
 # Development, process, and project  management
 
 - https://www.loomio.org/g/VwCufgQF/open-food-france
-- https://docs.google.com/presentation/d/1OaeajUOP3XF7UIbdpooMaBEC_gl-8A2ZC8ruwrEJYwg/edit#slide=id.p
+- [Open Food Network Deutschland - 
+Software Entwicklungsprozess
+](https://docs.google.com/presentation/d/1OaeajUOP3XF7UIbdpooMaBEC_gl-8A2ZC8ruwrEJYwg/edit#slide=id.p)
 
 # Social
 
