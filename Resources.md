@@ -12,6 +12,7 @@
 - http://www.fao.org/3/i0510e/i0510e.pdf
 - https://commown.coop/
 - https://fr.wikipedia.org/wiki/Agriculture
+- https://www.datafoodconsortium.org/fr/nos-actualites/
 
 # Business intelligence, statistics and so on
 
@@ -47,6 +48,8 @@ Software Entwicklungsprozess
 - https://github.com/rbenv/rbenv
 - https://fedoraproject.org/wiki/EPEL#What_is_Extra_Packages_for_Enterprise_Linux_.28or_EPEL.29.3F
 - https://developer.fedoraproject.org/start/sw/web-app/rails.html
+- https://github.com/openfoodfoundation/openfoodnetwork/blob/master/GETTING_STARTED.md
+
 
 # Terminology
 
