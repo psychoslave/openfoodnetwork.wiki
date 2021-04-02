@@ -43,6 +43,8 @@ Software Entwicklungsprozess
 - https://www.openfoodnetwork.org/software-platform/
 - https://docs.stimulusreflex.com/
 - https://github.com/obie/guide-to-reactive-rails
+- https://metova.com/choosing-a-ruby-version-management-tool-rbenv-vs-rvm/
+- https://github.com/rbenv/rbenv
 
 # Terminology
 
