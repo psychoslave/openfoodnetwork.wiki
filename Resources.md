@@ -49,6 +49,7 @@ Software Entwicklungsprozess
 - https://fedoraproject.org/wiki/EPEL#What_is_Extra_Packages_for_Enterprise_Linux_.28or_EPEL.29.3F
 - https://developer.fedoraproject.org/start/sw/web-app/rails.html
 - https://github.com/openfoodfoundation/openfoodnetwork/blob/master/GETTING_STARTED.md
+- https://guides.spreecommerce.org/developer/
 
 
 # Terminology
