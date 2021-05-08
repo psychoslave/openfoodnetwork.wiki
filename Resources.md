@@ -50,7 +50,7 @@ Software Entwicklungsprozess
 - https://developer.fedoraproject.org/start/sw/web-app/rails.html
 - https://github.com/openfoodfoundation/openfoodnetwork/blob/master/GETTING_STARTED.md
 - https://guides.spreecommerce.org/developer/
-
+- https://gorails.com/setup/ubuntu/21.04#ruby-rbenv
 
 # Terminology
 
