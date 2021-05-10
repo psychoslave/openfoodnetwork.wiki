@@ -13,6 +13,7 @@
 - https://commown.coop/
 - https://fr.wikipedia.org/wiki/Agriculture
 - https://www.datafoodconsortium.org/fr/nos-actualites/
+- http://www.ipes-food.org/pages/LongFoodMovement
 
 # Business intelligence, statistics and so on
 
@@ -22,16 +23,29 @@
 
 - https://www.openfoodnetwork.org/become-a-contributor/
 
+# Debriefing
+- https://docs.google.com/document/d/1QQt1w9jR5V-qIW8cSJwSepjtdBu1JAYNIpsQT_pk4MI/edit
+- [AG permanente : nouveau projet associatifs, statuts, adhésion, etc. (Open Food France)](https://www.loomio.org/d/gxBfUW8i/ag-permanente-nouveau-projet-associatifs-statuts-adh-sion-etc-)
+
+
 # Education
 
 - https://www.godan.info/training-courses
 
-# Development, process, and project  management
+# Epistemology
+
+- [https://nodejs.dev/learn/a-brief-history-of-nodejs](A brief history of Node.js)
+
+# Development, process, and project management
 
 - https://www.loomio.org/g/VwCufgQF/open-food-france
 - [Open Food Network Deutschland - 
 Software Entwicklungsprozess
 ](https://docs.google.com/presentation/d/1OaeajUOP3XF7UIbdpooMaBEC_gl-8A2ZC8ruwrEJYwg/edit#slide=id.p)
+
+# Societal Debate
+
+- https://www.helloasso.com/associations/a-c-est-mieux/evenements/projection-la-bataille-du-libre?fbclid=IwAR2fZKPM-axsMfNqOJ2PHtHBPavKBFHZ9tuNNKaFDomXvkakUdx2vFWONXY
 
 # Social
 
@@ -51,11 +65,20 @@ Software Entwicklungsprozess
 - https://github.com/openfoodfoundation/openfoodnetwork/blob/master/GETTING_STARTED.md
 - https://guides.spreecommerce.org/developer/
 - https://gorails.com/setup/ubuntu/21.04#ruby-rbenv
+- https://www.w3.org/TR/owl-ref/
+- http://owl.semanticweb.org/page/Owl:equivalentClass
+- https://drive.google.com/file/d/1UX8zbpvk9MqXqXDePgyXTsfeCrgu30Zv/view
+- https://valueflo.ws/specification/diagrams/uml.html
+- https://github.com/datafoodconsortium/dfc-prototype-V3
 
 # Terminology
 
 - https://en.wiktionary.org/wiki/Appendix:Glossary_of_agriculture
 - https://fr.wiktionary.org/wiki/Annexe:Glossaire_de_l’agriculture
+
+# Webinars 
+
+- https://www.youtube.com/watch?v=MUqcqLzAsWY
 
 # Other
 
