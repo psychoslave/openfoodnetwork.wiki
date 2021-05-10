@@ -14,6 +14,8 @@
 - https://fr.wikipedia.org/wiki/Agriculture
 - https://www.datafoodconsortium.org/fr/nos-actualites/
 - http://www.ipes-food.org/pages/LongFoodMovement
+- https://www.etcgroup.org/sites/www.etcgroup.org/files/files/blockingthechain_english_web.pdf
+- [Open Farmgate Handbook | Content | 2021-04-06](https://docs.google.com/document/d/1I-tG-Yng2lps-34BlEPVGEaodND3z-Pc70Wre38r7As/edit)
 
 # Business intelligence, statistics and so on
 
