@@ -18,6 +18,9 @@
 - [Open Farmgate Handbook | Content | 2021-04-06](https://docs.google.com/document/d/1I-tG-Yng2lps-34BlEPVGEaodND3z-Pc70Wre38r7As/edit)
 - [Social impact Toolkit | Centre for Agroecology, Water and Resilience | Coventry University](https://www.social-impact-toolkit.co.uk/)
 - [Global OFN meeting - facilitation sheet](https://docs.google.com/spreadsheets/d/14TJgSejLlq_f4qe9bbsalTHevwuBRsNGX5SHJEdN21U/edit#gid=557732797&range=A1:C1)
+- https://www.openfoodfrance.org 
+- https://community.openfoodnetwork.org/t/delivery-circle-meeting-notes-april-13th/2264
+- https://community.openfoodnetwork.org/t/global-gathering-2020-day-5-a-code-of-conduct-for-ofn/2071
 
 # Business intelligence, statistics and so on
 
@@ -82,7 +85,9 @@ Software Entwicklungsprozess
 
 # Webinars 
 
-- https://www.youtube.com/watch?v=MUqcqLzAsWY
+- [Webinaire : Enjeux de l'interopérabilité et intérêt d'un langage numérique commun pour les circuits](https://www.youtube.com/watch?v=MUqcqLzAsWY)
+- [CoopCircuits: présentation et démonstration pour vendre votre production maraîchère en ligne](https://www.youtube.com/watch?v=KL9ZHvlbOo8)
+
 
 # Other
 
