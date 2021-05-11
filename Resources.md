@@ -88,7 +88,7 @@ Software Entwicklungsprozess
 
 - [Webinaire : Enjeux de l'interopérabilité et intérêt d'un langage numérique commun pour les circuits](https://www.youtube.com/watch?v=MUqcqLzAsWY)
 - [CoopCircuits: présentation et démonstration pour vendre votre production maraîchère en ligne](https://www.youtube.com/watch?v=KL9ZHvlbOo8)
-
+- [olivier de schutter open food network](https://www.youtube.com/results?search_query=olivier+de+schutter+open+food+network)
 
 # Other
 
