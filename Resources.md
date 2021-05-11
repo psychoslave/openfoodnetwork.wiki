@@ -23,6 +23,7 @@
 - https://community.openfoodnetwork.org/t/global-gathering-2020-day-5-a-code-of-conduct-for-ofn/2071
 - [Global South & Emerging Instances- Common Themes](https://docs.google.com/document/d/1CNOo4LKgul39LHZI3VYwFlg9oGRHex6wK1irr6-cZ0A/edit)
 - https://ec.europa.eu/programmes/horizon2020/
+- https://www.horizon-eu.eu/
 
 # Business intelligence, statistics and so on
 
