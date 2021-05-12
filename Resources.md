@@ -24,6 +24,7 @@
 - [Global South & Emerging Instances- Common Themes](https://docs.google.com/document/d/1CNOo4LKgul39LHZI3VYwFlg9oGRHex6wK1irr6-cZ0A/edit)
 - https://ec.europa.eu/programmes/horizon2020/
 - https://www.horizon-eu.eu/
+- https://community.openfoodnetwork.org/t/community-pledge-v2-january-2020/1847
 
 # Business intelligence, statistics and so on
 
