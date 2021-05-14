@@ -82,6 +82,7 @@ Software Entwicklungsprozess
 - https://drive.google.com/file/d/1UX8zbpvk9MqXqXDePgyXTsfeCrgu30Zv/view
 - https://valueflo.ws/specification/diagrams/uml.html
 - https://github.com/datafoodconsortium/dfc-prototype-V3
+- https://blog.travis-ci.com/2019-05-30-setting-up-a-ci-cd-process-on-github
 
 # Terminology
 
