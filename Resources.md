@@ -26,6 +26,7 @@
 - https://www.horizon-eu.eu/
 - https://community.openfoodnetwork.org/t/community-pledge-v2-january-2020/1847
 - [OFN power point](https://docs.google.com/presentation/d/1Qr4XjX2Eq8kxXHtXgb5djEFWoebz1Ou4ulgNb9osxoI/edit#slide=id.ga57b8af851_0_114)
+- [Resources for founders, collectives and co-operatives — Solid Co-op](https://solidcoop.ie/resources-for-founders-collectives-and-co-operatives)
 
 # Business intelligence, statistics and so on
 
