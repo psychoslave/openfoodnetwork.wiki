@@ -90,6 +90,11 @@ Software Entwicklungsprozess
 - https://en.wiktionary.org/wiki/Appendix:Glossary_of_agriculture
 - https://fr.wiktionary.org/wiki/Annexe:Glossaire_de_l’agriculture
 
+# Translation
+
+- https://ofn-user-guide.gitbook.io/ofn-super-admin-guide/set-up-your-user-guide
+- https://www.transifex.com/open-food-foundation/open-food-network/translate/
+
 # Webinars 
 
 - [Webinaire : Enjeux de l'interopérabilité et intérêt d'un langage numérique commun pour les circuits](https://www.youtube.com/watch?v=MUqcqLzAsWY)
