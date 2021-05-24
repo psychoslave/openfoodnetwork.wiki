@@ -56,6 +56,10 @@
 Software Entwicklungsprozess
 ](https://docs.google.com/presentation/d/1OaeajUOP3XF7UIbdpooMaBEC_gl-8A2ZC8ruwrEJYwg/edit#slide=id.p)
 
+# Press review
+
+- https://usbeketrica.com/fr/il-faut-reequilibrer-circuits-courts-et-longs-pour-resister-aux-chocs-a-venir
+
 # Societal Debate
 
 - https://www.helloasso.com/associations/a-c-est-mieux/evenements/projection-la-bataille-du-libre?fbclid=IwAR2fZKPM-axsMfNqOJ2PHtHBPavKBFHZ9tuNNKaFDomXvkakUdx2vFWONXY
