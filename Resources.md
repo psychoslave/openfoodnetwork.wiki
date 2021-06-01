@@ -88,11 +88,12 @@ Software Entwicklungsprozess
 
 - https://usbeketrica.com/fr/il-faut-reequilibrer-circuits-courts-et-longs-pour-resister-aux-chocs-a-venir
 
-# Debriefing, reports, minutes…
+# Debriefing, notes, reports, minutes…
 - [Synchronize data - exchange around DFC and OFN Autralia needs](https://docs.google.com/document/d/1kjI3LWNlrBvWcKP4t-UQFp8u0blba-8xgSlLbg_FSHw/edit#), also talk about Shopify
 - [POINT D’AVANCEMENT PROJET DATA FOOD CONSORTIUM 27.05.2021](https://docs.google.com/document/d/1GB93_VO9Q8CggoMvUwubOpLmQ6novpCG6zBPTst3ML4/edit)
 - [DATA FOOD CONSORTIUM : PREMIÈRE RENCONTRE LOGISTIQUE - 30 AVRIL 2021](https://docs.google.com/document/d/1Wte8gtvtymlBlECNATonuy9gHPbBsRswPpfpQRtwNao/edit)
 - [CR Deuxième rencontre logistique- 28 mai 2021](https://docs.google.com/document/d/1In6w6s64UKkNrbPTvb1XIdhln4hsQlK0ze9KD_EDCDg/edit)
+- [Team Sync Notes](https://www.notion.so/Team-Sync-Notes-4e29e88849824f20bd53e100cda3543b)
 
 # Societal Debate
 
