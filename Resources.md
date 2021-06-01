@@ -44,6 +44,7 @@
 - [Les outils numériques de vente : analyse comparative - Open Food France](https://www.openfoodfrance.org/les-outils-numeriques-de-vente-analyse-comparative/)
 - [Nos offres - CoopCircuits](https://apropos.coopcircuits.fr/offres/)
 - [https://community.openfoodnetwork.org/t/everything-you-need-to-know-about-the-open-food-network-community/8](https://community.openfoodnetwork.org/t/everything-you-need-to-know-about-the-open-food-network-community/8)
+- [Product Vision - Update - Product Development / Process - Open Food Network Community](https://community.openfoodnetwork.org/t/product-vision-update/2198)
 
 ## Logistic
 
