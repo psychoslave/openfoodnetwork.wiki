@@ -46,7 +46,7 @@
 - [https://community.openfoodnetwork.org/t/everything-you-need-to-know-about-the-open-food-network-community/8](https://community.openfoodnetwork.org/t/everything-you-need-to-know-about-the-open-food-network-community/8)
 - [Product Vision - Update - Product Development / Process - Open Food Network Community](https://community.openfoodnetwork.org/t/product-vision-update/2198)
 - [Assemblée Virtuelle - Association développant des communs de transition](http://www.virtual-assembly.org/)
-
+- [Roadmapping a Viable Community-Led Housing Sector for Ireland](https://soa.ie/)
 ## Logistic
 
 - https://www.academia.edu/22009579/Meta_mod%C3%A8le_de_r%C3%A9f%C3%A9rence_holonique_pour_la_gestion_de_la_tra%C3%A7abilit%C3%A9_du_produit_dans_la_cha%C3%AEne_logistique
