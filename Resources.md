@@ -84,7 +84,7 @@
 Software Entwicklungsprozess
 ](https://docs.google.com/presentation/d/1OaeajUOP3XF7UIbdpooMaBEC_gl-8A2ZC8ruwrEJYwg/edit#slide=id.p)
 - [What “Presence” Means for Effectiveness](https://www.waterfordinc.com/post/2017/06/09/what-presence-means-for-effectiveness)
-
+- [Thomas Hübl: Healing Trauma (E54) | Charles Eisenstein](https://charleseisenstein.org/podcasts/new-and-ancient-story-podcast/thomas-hubl-healing-trauma-e54/)
 
 # Press review
 
